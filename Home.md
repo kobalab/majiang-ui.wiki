@@ -1,1 +1,8 @@
-Welcome to the majiang-ui wiki!
+# majiang-ui v1.3.0
+
+麻雀UIライブラリ
+
+手牌表示、盤面表示、牌譜再生 など画面表示やユーザとのインタラクションを実現するクラス群を提供します。
+
+## 型
+ * [[DOM]] - DOMノードに対応した jQuery オブジェクト

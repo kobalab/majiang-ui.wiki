@@ -9,3 +9,4 @@
 
 ## クラス
  * [[Majiang.UI.pai]] - 牌表示関数を生成する関数
+ * [[Majiang.UI.audio]] - 音声出力関数を生成する関数

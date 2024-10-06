@@ -4,7 +4,7 @@
   - **loaddata** - [[DOM]]
   - *返り値* - function
     - **name** - string
-    - *返り値* - [[DOM]]
+    - *返り値* - \<audio>
 
 **loaddata** 配下から ``audio`` 要素を検索する。
 対象の audio 要素は以下の属性を必須とする。

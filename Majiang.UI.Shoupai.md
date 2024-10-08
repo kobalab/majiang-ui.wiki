@@ -57,9 +57,9 @@ root
       .pai(data-pai="m1")
     span.mianzi
       span.rotate
-        .pai(data-pai="p7")
-      .pai(data-pai="p6")
-      .pai(data-pai="p8")
+        .pai(data-pai="s7")
+      .pai(data-pai="s6")
+      .pai(data-pai="s8")
 ```
 ツモった牌は ``.zimo`` で囲む。
 副露面子は副露順にそれぞれ ``.mianzi`` で囲み、副露したことを示す横向きの牌はさらに ``.rotate`` で囲む。

@@ -33,7 +33,7 @@ root
 手牌を表示する。
 **open** が指定された場合、手牌を 見せる/伏せる の状態を変更する。
 
-{m123p4s888 p0 s7-68 z11=1-1}
+<img width="383" alt="スクリーンショット 2024-10-08 18 29 06" src="https://github.com/user-attachments/assets/8e37d63a-89c2-412a-9cc3-61c71d9cf1a6">
 
 上記の手牌の場合、root配下を以下の構成のDOMノードに変更する。
 ```.pug

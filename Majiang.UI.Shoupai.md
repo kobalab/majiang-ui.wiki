@@ -22,7 +22,7 @@ root
 ``.bingpai`` は(打牌可能な)手牌の表示領域、``.fulou`` は副露牌の表示領域である。
 
 インスタンスを生成しただけでは手牌は表示しない。
-表示するためには [[#redraw]] の呼出しが必要である。
+表示するためには [#redraw](#redraw) の呼出しが必要である。
 
 ## インスタンスメソッド
 
@@ -49,14 +49,14 @@ root
     span.zimo
       .pai(data-pai="p0")
   .fulou
-    .mianzi
+    span.mianzi
       .pai(data-pai="m1")
       span.rotate
         .pai(data-pai="m1")
         .pai(data-pai="m1")
       .pai(data-pai="m1")
-    .mianzi
-      .rotate
+    span.mianzi
+      span.rotate
         .pai(data-pai="p7")
       .pai(data-pai="p6")
       .pai(data-pai="p8")

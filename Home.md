@@ -11,4 +11,5 @@
  * [[Majiang.UI.pai]] - 牌表示関数を生成する関数
  * [[Majiang.UI.audio]] - 音声出力関数を生成する関数
  * [[Majiang.UI.Shoupai]] - 手牌を表示するクラス
+ * [[Majiang.UI.Shan]] - 牌山を表示するクラス
  * [[Majiang.UI.He]] - 捨て牌を表示するクラス

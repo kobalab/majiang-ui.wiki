@@ -3,12 +3,12 @@
 ### pai()
   - **loaddata** - [[DOM]]
   - *返り値* - function
-    - **p** - [牌](https://github.com/kobalab/majiang-core/wiki/%E7%89%8C)
+    - **p** - [牌](https://github.com/kobalab/majiang-core/wiki/牌)
     - *返り値* - [[DOM]]
 
 **loaddata** 配下から ``.pai`` にマッチするDOMノードを検索し、牌の雛形とする。
 雛形となるDOMノードは以下の属性を必須とする。
- - **data-pai** - [牌](https://github.com/kobalab/majiang-core/wiki/%E7%89%8C)
+ - **data-pai** - [牌](https://github.com/kobalab/majiang-core/wiki/牌)
 
 生成された関数は、**p** をキーに属性 **data-pai** を検索し、一致した雛形をコピーして返す。
 

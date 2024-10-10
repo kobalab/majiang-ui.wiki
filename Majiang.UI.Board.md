@@ -27,22 +27,22 @@ root
         .shangjia
     .shan
 
-  > .player.main
+  .player.main
   .shoupai.main
   .he.main
   .say.main
 
-  > .player.xiajia
+  .player.xiajia
   .shoupai.xiajia
   .he.xiajia
   .say.xiajia
 
-  > .player.duimian
+  .player.duimian
   .shoupai.duimian
   .he.duimian
   .say.duimian
 
-  > .player.shangjia
+  .player.shangjia
   .shoupai.shangjia
   .he.shangjia
   .say.shangjia

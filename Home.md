@@ -14,6 +14,7 @@
  * [[Majiang.UI.Shan]] - 牌山を表示するクラス
  * [[Majiang.UI.He]] - 捨て牌を表示するクラス
  * [[Majiang.UI.Board]] - 卓情報を表示するクラス
+ * [[Majiang.UI.HuleDialog]] - 和了・流局時のダイアログを表示するクラス
 
 ## 内部関数
   * [[mianzi]] - 面子表示関数を生成する関数

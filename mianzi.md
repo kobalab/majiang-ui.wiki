@@ -8,7 +8,7 @@
 
 関数 **pai** 使って面子を表すDOMノードを生成する関数を生成し、返す。
 
-<span style="white-space:pre;"><img src="https://kobalab.github.io/paiga/yman3.gif" width="26" height="19" alt="m3-"><img src="https://kobalab.github.io/paiga/man1.gif" width="19" height="26" alt="m1"><img src="https://kobalab.github.io/paiga/man2.gif" width="19" height="26" alt="m2"></span>
+<span style="white-space:pre;"><img src="https://kobalab.github.io/paiga/2/m3_.png" width="25" height="19" alt="m3-"><img src="https://kobalab.github.io/paiga/2/m1.png" width="19" height="25" alt="m1"><img src="https://kobalab.github.io/paiga/2/m2.png" width="19" height="25" alt="m2"></span>
  であれば、生成されるDOMノードは以下の構成となる。
 ``` .pug
 span.mianzi

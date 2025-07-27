@@ -30,7 +30,7 @@ root
 
 牌山を表示する。
 
-配牌直後でドラ表示牌 <span style="white-space:pre;"><img src="https://kobalab.github.io/paiga/sou1.gif" width="19" height="26" alt="s1"></span> の場合、root配下を以下の構成のDOMノードに変更する。
+配牌直後でドラ表示牌 <span style="white-space:pre;"><img src="https://kobalab.github.io/paiga/2/s1.png" width="19" height="25" alt="s1"></span> の場合、root配下を以下の構成のDOMノードに変更する。
 ``` .pug
 root
   .baopai

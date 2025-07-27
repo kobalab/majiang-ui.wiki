@@ -33,7 +33,7 @@ root
 手牌を表示する。
 **open** が指定された場合、手牌を 見せる/伏せる の状態を変更する。
 
-<img width="383" alt="m123p4s888p0,z111=1,s67-8" src="https://github.com/user-attachments/assets/8e37d63a-89c2-412a-9cc3-61c71d9cf1a6">
+<span style="white-space:pre;"><img src="https://kobalab.github.io/paiga/2/m1.png" width="24" height="32" alt="m1"><img src="https://kobalab.github.io/paiga/2/m2.png" width="24" height="32" alt="m2"><img src="https://kobalab.github.io/paiga/2/m3.png" width="24" height="32" alt="m3"><img src="https://kobalab.github.io/paiga/2/p4.png" width="24" height="32" alt="p4"><img src="https://kobalab.github.io/paiga/2/s8.png" width="24" height="32" alt="s8"><img src="https://kobalab.github.io/paiga/2/s8.png" width="24" height="32" alt="s8"><img src="https://kobalab.github.io/paiga/2/s8.png" width="24" height="32" alt="s8">&nbsp;<img src="https://kobalab.github.io/paiga/2/p0.png" width="24" height="32" alt="p0">&nbsp;&nbsp;<img src="https://kobalab.github.io/paiga/2/s7_.png" width="32" height="24" alt="s7-"><img src="https://kobalab.github.io/paiga/2/s6.png" width="24" height="32" alt="s6"><img src="https://kobalab.github.io/paiga/2/s8.png" width="24" height="32" alt="s8">&nbsp;<img src="https://kobalab.github.io/paiga/2/z1.png" width="24" height="32" alt="z1"><img src="https://kobalab.github.io/paiga/2/z11_.png" width="32" height="48" alt="z11="><img src="https://kobalab.github.io/paiga/2/z1.png" width="24" height="32" alt="z1"></span>
 
 上記の手牌の場合、root配下を以下の構成のDOMノードに変更する。
 ```.pug

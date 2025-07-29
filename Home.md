@@ -1,4 +1,4 @@
-# majiang-ui v1.5.0
+# majiang-ui v1.6.0
 
 麻雀UIライブラリ
 

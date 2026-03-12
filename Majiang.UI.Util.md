@@ -60,3 +60,42 @@ transition: opacity 0.4s ease-in-out;
     }
 }
 ```
+## selector
+
+### setSelector
+  - **list** - [[DOM]]
+  - **namespace** - string
+  - **param** - object
+
+**list** で指定した要素リスト(jQueryオブジェクト)に **namespace** で指定したネームスペースで選択UIを追加する。
+**params** には以下のオプションを指定できる。
+
+  - **confirm**<br>
+    「確定」の動作に使用するキーのキー名。
+    デフォルト値は ``Enter``。
+  - **prev**<br>
+    「前を選択」の動作に使用するキーのキー名。
+    デフォルト値は ``ArrowLeft``。
+  - **next**<br>
+    「次を選択」の動作に使用するキーのキー名。
+    デフォルト値は ``ArrowRight``。
+  - **tabindex**<br>
+    要素の tabindex 属性に設定する値。
+    タブ移動の対象外としたい場合は ``-1`` を指定する。
+    デフォルト値は ``0``。
+  - **focus**<br>
+    最初に選択状態にする要素のインデックス。
+    負の値を指定すると末尾からのインデックスとして解釈する。
+    初期状態で選択なしとする場合は ``null`` を指定する。
+    デフォルト値は ``0``。
+  - **touch**
+    真の場合、タッチを選択と解釈する。
+    偽の場合はタッチで即確定する。
+    デフォルト値は ``true``。
+
+**confirm**、**prev** / **next** に ``null`` を指定すると、それぞれのキー操作が無効になる。
+
+### clearSelector
+  - **namespace** - string
+
+**namespace** で指定されたネームスペースを持つ選択UIを解除する。

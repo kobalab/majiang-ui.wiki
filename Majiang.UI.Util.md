@@ -99,3 +99,13 @@ transition: opacity 0.4s ease-in-out;
   - **namespace** - string
 
 **namespace** で指定されたネームスペースを持つ選択UIを解除する。
+
+## flipInput
+
+### flipInput
+  - **flip** - [[DOM]]
+
+2つの子要素 A、B を持つDOMノード **flip** に A、B が反転するようなUIを追加する。
+**flip** は属性 tabindex をもつ要素で、通常は A を表示している。
+フォーカスされたときに B に表示を切り替えフォーカス(および tabindex)も B に移す。
+B がフォーカスを失うと A を表示した状態に戻る。

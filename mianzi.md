@@ -24,8 +24,9 @@ span.mianzi
 
 ## 使用例
 ``` .js
-    const pai = Majiang.UI.pai($('#loaddata'));     // 牌表示関数を生成
+    const pai    = Majiang.UI.pai($('#loaddata'));  // 牌表示関数を生成
+    const mianzi = require('./mianzi')(pai);        // 面子表示関数を生成
 
     /* id="mianzi" のDOMノードに面子(m123-)を表示する */
-    $('#mianzi').append(mianzi(pai)('m123-'));
+    $('#mianzi').append(mianzi('m123-'));
 ```
